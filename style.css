@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+nav{
+    background-color: rgba(0, 0, 0, 0.808);
+    color: white;
+    padding: 20px;
+    margin: 10px;
+}
+
+li,ul,h1{
+    display: inline-block;
+}
+ul{
+    margin-left: 60%;
+    font-size: 30px;
+}
+h1{
+    font-size: 40px;
+}
+a{
+    color:rgb(43, 234, 234);
+}
+a:hover{
+    color:white;
+
+}
+
+a{
+    cursor: pointer;
+    
+}
+input{
+    width: 50%;
+    padding: 18px;
+    margin-left:20%;
+    margin-top: 20px;
+}
+img{
+    width: 250px;
+    height: 250px;
+}
+.box{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    width: 250px;
+    background-color:rgba(0, 0, 0, 0.622) ;
+    margin-left: 10%;
+    color:azure;
+    margin-top: 40px;
+}
+.contact,.abc{
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 10px;
+    padding-top:20px ;
+}
+.abc{
+    margin-bottom: 30px;
+}
+.register{
+    text-align: center;
+    color: rgb(90, 3, 3);
+    background-color: rgb(241, 198, 144);
+    margin: 10px;
+    padding: 10px;
+}
+.register a{
+    color: red;
+}
+.About{
+    text-align: center;
+    color: white;
+    background-color: black;
+    margin: 10px;
+    padding: 20px;
+
+}
+.register a{
+    color: rgb(107, 107, 236);
+}
